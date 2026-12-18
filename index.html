@@ -27,6 +27,31 @@
     @media(max-width:900px){.hero-inner{grid-template-columns:1fr;padding:75px 0}.viz{height:370px;max-width:560px;width:100%;margin:auto}.orb{height:340px;width:340px}.label-top{right:8%}.label-bottom{left:7%}.intro-grid,.feature{grid-template-columns:1fr}.links{position:absolute;top:76px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:18px 24px;display:none;flex-direction:column;align-items:start;gap:17px}.links.open{display:flex}.menu-btn{display:block}.timeline{grid-template-columns:1fr}.contact-box{display:block}.contact-actions{margin-top:20px}}
     @media(max-width:600px){.container{width:min(calc(100% - 32px),var(--max))}.hero-inner{padding:56px 0 55px;min-height:auto}h1{font-size:49px}.hero-lead{font-size:16px}.viz{height:310px}.orb{width:280px;height:280px}.label-top{right:0;top:24px}.label-bottom{left:0;bottom:10px}section{padding:70px 0}.research-grid{grid-template-columns:1fr}.section-head{align-items:start}.publication{grid-template-columns:32px 1fr;gap:12px}.pub-chip{grid-column:2;width:max-content}.terminal pre{padding:16px;font-size:11px}.contact-box{padding:28px}.foot-in{flex-direction:column}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+    .hero {
+  position: relative;
+  min-height: 450px;
+  padding: 80px 40px;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(250, 251, 249, 0.90),
+      rgba(250, 251, 249, 0.20)
+    ),
+    url("water-droplet.gif");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 12px;
+}
+
+.hero h1,
+.hero p {
+  position: relative;
+  z-index: 1;
+}
   </style>
 </head>
 <body>
